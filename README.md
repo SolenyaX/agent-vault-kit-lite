@@ -12,6 +12,8 @@ Claude Code forgets everything between sessions unless you tell it where to look
 
 Plain Markdown on your own disk. No plugins, no server.
 
+**Watch the 74-second demo:** [media/agent-vault-kit-demo.mp4](media/agent-vault-kit-demo.mp4)
+
 ## Install
 1. Move the `Agent Vault` folder where you want it and open it in Obsidian (Open folder as vault).
 2. Double-click `Setup/1 Connect Claude Code.command` (if macOS blocks it: System Settings → Privacy & Security → Open Anyway). It backs up your Claude Code settings first and never deletes anything.
